@@ -1,0 +1,15 @@
+//Print the multiplication table of a number the user enters.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num;
+  cout<<"Enter the number for its multiplication table to be displayed: ";
+    cin>>num;
+
+    for(int i=1; i<=10; i++){
+        
+    }
+}
+//NOT COMPLETE
