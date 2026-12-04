@@ -1,0 +1,33 @@
+//declaring variables, taking input, displaying output details
+
+#include <iostream>
+
+int main() {
+using namespace std;
+
+string name;
+int age;
+char initialofLastname;
+float annualPercentage;
+
+    cout<<"Enter your first name: ";
+    cin>> name;
+    
+    cout<<"Enter your age: ";
+    cin>> age;
+    
+    cout<<"Enter the initial of your last name: ";
+    cin>> initialofLastname;
+    
+    cout<<"Enter your percentage: ";
+    cin>> annualPercentage;
+
+//display
+    cout<< "----Student Details----"<< endl;
+    cout<<"First Name: " << name << endl;
+    cout<<"Age: "<< age<< endl;
+    cout<<"Last name initial: "<< initialofLastname<< endl;
+    cout<<"Annual percentage: "<< annualPercentage<<"%"<< endl;
+
+    return 0;
+}
