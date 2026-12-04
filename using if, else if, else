@@ -1,0 +1,47 @@
+#include <iostream>
+#include <string>
+
+using namespace std;
+
+int main() {
+
+string name;
+int age;
+char initialofLastname;
+float annualPercentage;
+
+    cout<<"Enter your first name: ";
+    cin>> name;
+    
+    cout<<"Enter your age: ";
+    cin>> age;
+    
+    cout<<"Enter the initial of your last name: ";
+    cin>> initialofLastname;
+    
+    cout<<"Enter your percentage: ";
+    cin>> annualPercentage;
+
+//display
+    cout<< "----Student Details----"<< endl;
+    cout<<"First Name: " << name << endl;
+    cout<<"Age: "<< age<< endl;
+    cout<<"Last name initial: "<< initialofLastname<< endl;
+    cout<<"Annual percentage: "<< annualPercentage<<"%"<< endl;
+
+//using if else
+      if(annualPercentage>=90){
+        cout<<"Grade: A"<<endl;
+    }
+    else if(annualPercentage>=80){
+        cout<<"Grade: B"<<endl;
+    }
+    else if(annualPercentage>=70){
+        cout<<"Grade: C"<<endl;
+    }
+    else{
+        cout<<"Your grade needs improvement!"<<endl;
+    }
+
+    return 0;
+}
