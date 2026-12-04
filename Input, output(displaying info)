@@ -1,10 +1,9 @@
 //declaring variables, taking input, displaying output details
 
 #include <iostream>
-
-int main() {
 using namespace std;
 
+int main() {
 string name;
 int age;
 char initialofLastname;
